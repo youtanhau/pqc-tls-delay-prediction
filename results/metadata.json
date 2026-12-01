@@ -1,0 +1,15 @@
+{
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "data_sha256": "1e06f29e4b4e5304824fbd04578fda591e57b502e88a0b0d0e6d1f88cb7511b7",
+  "rows": 720,
+  "groups": 60,
+  "seeds": [
+    7,
+    42,
+    2026
+  ]
+}
